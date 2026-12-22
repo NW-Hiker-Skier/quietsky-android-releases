@@ -2,7 +2,7 @@
 
 This repository publishes verification files for Quiet Sky Direct. The Android app is proprietary. Google Play uses a separate app and signing identity.
 
-## Verify version 2.0.33 (build 233)
+## Verify version 2.0.34 (build 234)
 
 Compare the SHA-256 of your downloaded APK with the [checksum](quietsky-direct.sha256). On Windows, run `Get-FileHash .\quietsky-direct.apk -Algorithm SHA256`. On Linux, save the checksum in the same folder as the APK and run `sha256sum -c quietsky-direct.sha256`.
 
